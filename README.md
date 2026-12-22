@@ -10,6 +10,16 @@ Projektseite: https://mchwrk.de/projekte/gerippten-halter/
 
 > **Ungetesteter Prototyp.** Der Halter wurde noch nicht gebaut oder gefahren, die Festigkeit ist nur berechnet. Löst sich ein Halter oder ein Glas, kann es ins Vorderrad geraten und einen Sturz verursachen. Lass Entwurf und Montage vor der ersten Fahrt von einer fachkundigen Person ansehen. Nutzung auf eigene Gefahr.
 
+## Varianten
+
+| Variante | Transportiert | Anbau |
+|---|---|---|
+| **Gerippten-Halter** (diese Seite) | 2 leere Gläser | je eins links und rechts |
+| [Flasche und Gläser geteilt](flasche-glaeser-geteilt/README.md) | 1,0-l-Flasche und 2 leere Gläser | Flasche links, Gläser rechts |
+| [Flasche und Gläser an einem Gabelbein](flasche-und-glaeser/README.md) | 1,0-l-Flasche und 2 leere Gläser | alles an einem Gabelbein, wenig Platz für den Schuh |
+
+Alle drei sind ungetestete Entwürfe. Der Rest dieser Seite beschreibt den Gerippten-Halter.
+
 ## Druckdateien
 
 | Drucker | Datei | Inhalt |
@@ -69,6 +79,7 @@ Außen am Gabelbein darf keine Bremsleitung und kein Kabel verlaufen.
 
 ## Vor jeder Fahrt
 
+- **Nie mit offenem Klettband fahren.** Ein offenes Band bleibt am Halter hängen, reicht bis zum Rad und kann es über die Speichen blockieren. Das kann auch passieren, wenn sich ein nasses oder schmutziges Klettband unterwegs löst. Ohne Flasche oder Glas das Band ganz abnehmen.
 - Schrauben und Klettband prüfen, nichts darf wackeln.
 - Lenker voll einschlagen: Nichts darf Reifen, Bremse, Rahmen oder Schuhe berühren.
 - Jeder Halter ragt etwa 19 cm von der Radmitte nach außen. Vorsicht an Engstellen.
