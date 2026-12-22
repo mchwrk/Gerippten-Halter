@@ -6,6 +6,8 @@ Projektseite: https://mchwrk.de/projekte/gerippten-halter/
 
 ![Zwei Halter an der Gabel](bilder/halter-an-der-gabel.png)
 
+**Video:** [Halter am Rad, Glas herausnehmen und einsetzen](video/gerippten-halter-video.mp4) (Computeranimation, 18 Sekunden)
+
 > **Ungetesteter Prototyp.** Der Halter wurde noch nicht gebaut oder gefahren, die Festigkeit ist nur berechnet. Löst sich ein Halter oder ein Glas, kann es ins Vorderrad geraten und einen Sturz verursachen. Lass Entwurf und Montage vor der ersten Fahrt von einer fachkundigen Person ansehen. Nutzung auf eigene Gefahr.
 
 ## Druckdateien
